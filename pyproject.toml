@@ -111,7 +111,7 @@ where = ["src"]
 
 [project.entry-points.'nomad.plugin']
 
-schema_package_entry_point = "plotsectiontest.schema_packages:schema_package_entry_point"
+plotsectiontesting = "plotsectiontest.schema_packages:plotsectiontesting"
 
 
 
