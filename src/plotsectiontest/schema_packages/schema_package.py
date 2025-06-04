@@ -16,7 +16,7 @@ from nomad.datamodel.metainfo.annotations import ELNAnnotation, ELNComponentEnum
 from nomad.metainfo import Quantity, SchemaPackage
 
 configuration = config.get_plugin_entry_point(
-    'plotsectiontest.schema_packages:schema_package_entry_point'
+    'plotsectiontest.schema_packages:plotsectiontesting'
 )
 
 m_package = SchemaPackage()
