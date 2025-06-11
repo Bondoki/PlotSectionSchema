@@ -1,6 +1,6 @@
 # plotsectiontest
 
-Testing the schema based on the discussion on discord.
+Testing the schema based on the discussion on discord how to plot and reference a schema.
 
 This `nomad` plugin was generated with `Cookiecutter` along with `@nomad`'s [`cookiecutter-nomad-plugin`](https://github.com/FAIRmat-NFDI/cookiecutter-nomad-plugin) template.
 
@@ -10,7 +10,7 @@ If you want to develop locally this plugin, clone the project and in the plugin 
 ```sh
 git clone https://github.com/CRC1415/plotsectiontest.git
 cd plotsectiontest
-python3.11 -m venv .pyenv
+python3.12 -m venv .pyenv
 . .pyenv/bin/activate
 ```
 
@@ -34,6 +34,7 @@ uv pip install -e '.[dev]'
 You can run locally the tests:
 ```sh
 python -m pytest -sv tests
+nomad -v --debug parse tests/data/test.archive.yaml  --show-archive > normalized.archive.json
 ```
 
 where the `-s` and `-v` options toggle the output verbosity.

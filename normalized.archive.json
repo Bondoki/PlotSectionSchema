@@ -1,0 +1,64 @@
+{
+  "data": {
+    "m_def": "plotsectiontest.schema_packages.schema_package.OverviewClass"
+  },
+  "metadata": {
+    "entry_name": "test.archive.yaml",
+    "entry_type": "OverviewClass",
+    "mainfile": "/home/bondoki_vdr/workspace/CRC1415/PlotSectionSchema/tests/data/test.archive.yaml",
+    "text_search_contents": [],
+    "n_quantities": 7,
+    "quantities": [
+      "",
+      "data",
+      "metadata",
+      "metadata.entry_name",
+      "metadata.entry_type",
+      "metadata.mainfile",
+      "metadata.quantities",
+      "metadata.section_defs",
+      "metadata.section_defs.definition_id",
+      "metadata.section_defs.definition_qualified_name",
+      "metadata.section_defs.used_directly",
+      "metadata.sections",
+      "results",
+      "results.properties"
+    ],
+    "sections": [
+      "nomad.datamodel.datamodel.EntryArchive",
+      "nomad.datamodel.datamodel.EntryMetadata",
+      "nomad.datamodel.results.Properties",
+      "nomad.datamodel.results.Results"
+    ],
+    "section_defs": [
+      {
+        "definition_qualified_name": "nomad.datamodel.data.ArchiveSection",
+        "definition_id": "7047cbff9980abff17cce4b1b6b0d1c783505b7f",
+        "used_directly": true
+      },
+      {
+        "definition_qualified_name": "nomad.datamodel.datamodel.EntryArchive",
+        "definition_id": "59bd281138d9e7c0a64f951a92b8bbe72d8e903a",
+        "used_directly": true
+      },
+      {
+        "definition_qualified_name": "nomad.datamodel.datamodel.EntryMetadata",
+        "definition_id": "64204c5d96eb1385b547f3cb9148aa6d6a7c6f2a",
+        "used_directly": true
+      },
+      {
+        "definition_qualified_name": "nomad.datamodel.results.Properties",
+        "definition_id": "de7f5d432823a8b2fb004a26fdb4b12236d7f30f",
+        "used_directly": true
+      },
+      {
+        "definition_qualified_name": "nomad.datamodel.results.Results",
+        "definition_id": "2b648a77437e2a95120a43bf67350a183cd04cbf",
+        "used_directly": true
+      }
+    ]
+  },
+  "results": {
+    "properties": {}
+  }
+}
